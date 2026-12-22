@@ -5,6 +5,7 @@ ENTRY = """Gravity did it; I merely provided the paw, the eye contact, and the d
 
 
 def main():
+    assert ENTRY.strip(), "entry must not be blank"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
